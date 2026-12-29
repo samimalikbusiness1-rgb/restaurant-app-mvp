@@ -202,28 +202,7 @@ The application provides payment-method selection for Cash on Delivery, Card, Ea
 
 
 
-#  Assignment 4 – Freelancing Platforms
 
-The fourth assignment focused on exploring international freelancing platforms and creating professional freelancing profiles.
-
-We were required to register on different freelancing websites, create accounts, and set up professional profiles to understand how freelancing platforms work.
-
-## Freelancing Platforms
-
-The following four platforms were selected for this assignment:
-
-1. **Upwork** – https://www.upwork.com/
-2. **Truelancer** – https://www.truelancer.com/
-3. **Freelancer.com** – https://www.freelancer.com/
-4. **PeoplePerHour** – https://www.peopleperhour.com/
-
-## Activities Performed
-
-- Registered accounts on all four freelancing platforms.
-- Logged into each platform.
-- Created professional freelancing profiles.
-- Added profile information and professional details.
-- Explored platform interfaces and features.
 - Understood how freelancers present their skills and services.
 - Explored client projects and freelancing opportunities.
 
