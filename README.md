@@ -199,3 +199,37 @@ The backend APIs can be tested using Postman or Thunder Client.
 ## 💳 Payment Information
 
 The application provides payment-method selection for Cash on Delivery, Card, Easypaisa, and JazzCash. Selecting a payment method does not itself process an online payment; a payment gateway integration would be required for real transactions.
+
+
+
+# Assignment 4 – Freelancing Profile and Proposals
+
+The fourth assignment focused on exploring international freelancing platforms and creating professional freelancing profiles.
+
+We were required to register on different freelancing websites, create accounts, and set up professional profiles to understand how freelancing platforms work.
+
+### Freelancing Platforms
+
+The following four platforms were selected for this assignment:
+
+1. **Upwork** – https://www.upwork.com/
+2. **Truelancer** – https://www.truelancer.com/
+3. **Freelancer.com** – https://www.freelancer.com/
+4. **PeoplePerHour** – https://www.peopleperhour.com/
+
+### Activities Performed
+
+- Registered accounts on all four freelancing platforms.
+- Logged into each platform.
+- Created professional freelancing profiles.
+- Added profile information and professional details.
+- Added relevant skills and development expertise.
+- Explored platform interfaces and features.
+- Understood how freelancers present their skills and services.
+- Explored client projects and freelancing opportunities.
+- Learned about bidding systems and free proposal options.
+- Prepared to showcase mobile application development projects.
+
+### Screenshots
+
+Screenshots of all four completed freelancing profiles are included in A4 as proof of account creation and profile setup.
