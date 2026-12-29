@@ -202,10 +202,3 @@ The application provides payment-method selection for Cash on Delivery, Card, Ea
 
 
 
-
-- Understood how freelancers present their skills and services.
-- Explored client projects and freelancing opportunities.
-
-## Screenshots
-
-Screenshots of all four completed freelancing profiles are included in A4 folder as proof of account creation and profile setup.
