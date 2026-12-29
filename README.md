@@ -1,4 +1,4 @@
-# 🍽️ Bite Club — Restaurant App FULL STACK (Assignment#02)
+# 🍽️ Bite Club — Restaurant App FULL STACK (Assignment# 01&02)
 
 Bite Club is a restaurant application developed using React Native (Expo), Node.js, Express.js, and MongoDB. The application allows customers to explore food items, manage their cart, place orders, and make table reservations. It also includes a manager role for managing menu items and orders.
 
