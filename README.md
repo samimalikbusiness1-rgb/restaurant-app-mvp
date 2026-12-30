@@ -200,6 +200,49 @@ The backend APIs can be tested using Postman or Thunder Client.
 The application provides payment-method selection for Cash on Delivery, Card, Easypaisa, and JazzCash. Selecting a payment method does not itself process an online payment; a payment gateway integration would be required for real transactions.
 
 
+
+
+# 5. Assignment 3 – Pandora Portal
+
+The third assignment focused on identifying a real business problem, proposing a digital solution, and developing a mobile application.
+
+**Pandora Portal** is a mobile application developed specifically for the shops operating under Pandora. It provides a centralized platform to manage shop registrations, shop information, membership applications, and important updates.
+
+## Project Overview
+
+Pandora Portal helps manage the shops associated with Pandora through a digital platform. It allows administrators to register shops, manage their details, review membership applications, and maintain organization records.
+
+## Main Features
+
+- **Home Dashboard:** Provides access to available services and important information.
+- **Shop Management:** Allows administrators to manage Pandora's registered shops.
+- **Shop Registration:** Provides a form to register shops.
+- **Membership Applications:** Allows administrators to approve or reject membership requests.
+- **Shop Information:** Displays shop names, addresses, and details.
+- **Shop Status:** Supports active, suspended, and inactive statuses.
+- **Announcements:** Displays important updates and notifications.
+- **Important Contacts:** Provides relevant contact information.
+- **Emergency Information:** Provides emergency-related information.
+- **Admin Panel:** Allows the super admin to manage shop records and registrations.
+
+## Technologies Used
+
+- React Native
+- Expo
+- JavaScript
+- Node.js
+- MongoDB
+
+## Screenshots
+
+Screenshots of Pandora Portal are included to demonstrate its home dashboard, shop management, registration forms, and admin features.
+
+## Conclusion
+
+Pandora Portal provides a centralized digital management system for Pandora's shops, making shop registration, information management, and administrative tasks easier and more organized.
+
+
+
 # 6. Assignment 4 – Freelancing Platforms
 
 The fourth assignment focused on exploring international freelancing platforms and creating professional freelancing profiles.
