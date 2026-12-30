@@ -202,7 +202,7 @@ The application provides payment-method selection for Cash on Delivery, Card, Ea
 
 
 
-# 5. Assignment 3 – Pandora Portal
+# Assignment 3 – Pandora Portal
 
 The third assignment focused on identifying a real business problem, proposing a digital solution, and developing a mobile application.
 
@@ -243,7 +243,7 @@ Pandora Portal provides a centralized digital management system for Pandora's sh
 
 
 
-# 6. Assignment 4 – Freelancing Platforms
+# Assignment 4 – Freelancing Platforms
 
 The fourth assignment focused on exploring international freelancing platforms and creating professional freelancing profiles.
 
